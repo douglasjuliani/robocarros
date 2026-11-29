@@ -1,14 +1,14 @@
 {
- "data": "2026-11-29T03:49:19+00:00",
- "ativos": 319,
- "novos": 319,
+ "data": "2026-11-29T13:32:16+00:00",
+ "ativos": 314,
+ "novos": 314,
  "email_enviado": false,
  "fontes": [
   {
    "busca": "Duster",
    "fonte": "olx",
    "anuncios": 750,
-   "aprovados": 330
+   "aprovados": 255
   },
   {
    "busca": "Duster",
