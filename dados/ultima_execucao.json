@@ -1,20 +1,20 @@
 {
- "data": "2026-11-29T13:32:16+00:00",
- "ativos": 314,
- "novos": 314,
+ "data": "2026-11-29T21:51:03+00:00",
+ "ativos": 317,
+ "novos": 317,
  "email_enviado": false,
  "fontes": [
   {
    "busca": "Duster",
    "fonte": "olx",
    "anuncios": 750,
-   "aprovados": 255
+   "aprovados": 315
   },
   {
    "busca": "Duster",
    "fonte": "webmotors",
    "anuncios": 360,
-   "aprovados": 297
+   "aprovados": 296
   },
   {
    "busca": "Duster",
