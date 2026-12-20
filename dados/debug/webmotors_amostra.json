@@ -1,56 +1,44 @@
 {
- "UniqueId": 83191921,
+ "UniqueId": 83112045,
  "Media": {
   "Photos": [
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14192412926.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM1628512669.jpg",
     "Order": 1
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14192563784.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16285926021.jpg",
     "Order": 2
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14192744636.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16291057333.jpg",
     "Order": 3
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14192900176.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16292002780.jpg",
     "Order": 4
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14193067397.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16292862836.jpg",
     "Order": 5
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14193232459.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16293847012.jpg",
     "Order": 6
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14193397274.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16295233594.jpg",
     "Order": 7
    },
    {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14193549095.jpg",
+    "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM16300006336.jpg",
     "Order": 8
-   },
-   {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14193723442.jpg",
-    "Order": 9
-   },
-   {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem1419387894.jpg",
-    "Order": 10
-   },
-   {
-    "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14194020266.jpg",
-    "Order": 11
    }
   ]
  },
- "PhotoPath": "2026\\202612\\20261216\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem14192412926.jpg",
+ "PhotoPath": "2026\\202612\\20261213\\renaultduster1616vsceflexiconicxtronic-WMIMAGEM1628512669.jpg",
  "Specification": {
-  "Title": "RENAULT DUSTER 1.6 16V SCE FLEX INTENSE PLUS X-TRONIC",
+  "Title": "RENAULT DUSTER 1.6 16V SCE FLEX ICONIC X-TRONIC",
   "Make": {
    "id": 30,
    "Value": "RENAULT"
@@ -60,22 +48,22 @@
    "Value": "DUSTER"
   },
   "Version": {
-   "id": 379584,
-   "Value": "1.6 16V SCE FLEX INTENSE PLUS X-TRONIC"
+   "id": 348335,
+   "Value": "1.6 16V SCE FLEX ICONIC X-TRONIC"
   },
-  "YearFabrication": "2025",
-  "YearModel": 2026.0,
-  "Odometer": 21987.0,
-  "Transmission": "Automática",
+  "YearFabrication": "2022",
+  "YearModel": 2023.0,
+  "Odometer": 45900.0,
+  "Transmission": "CVT",
   "NumberPorts": "4",
   "BodyType": "Utilitário esportivo",
   "Auction": false,
   "VehicleAttributes": [
    {
-    "Name": "Aceita troca"
+    "Name": "Único dono"
    },
    {
-    "Name": "IPVA pago"
+    "Name": "Todas as revisões feitas pela concessionária"
    }
   ],
   "Armored": "N",
@@ -88,23 +76,22 @@
   "Traction": "Dianteira",
   "TrunkCapacity": "475 l",
   "FuelTankCapacity": "50 l",
-  "WheelSize": "16"
+  "WheelSize": "17"
  },
  "Seller": {
-  "Id": 3876298,
-  "SellerType": "PJ",
+  "Id": 6589652,
+  "SellerType": "PF",
   "City": "São Paulo",
   "State": "São Paulo (SP)",
   "AdType": {
-   "id": 2,
-   "Value": "Concessionária"
+   "id": 4,
+   "Value": "Pessoa Física"
   },
-  "BudgetInvestimento": 1,
+  "BudgetInvestimento": 0,
   "DealerScore": 0,
   "CarDelivery": false,
   "TrocaComTroco": false,
   "ExceededPlan": false,
-  "FantasyName": "R Point Vila Guilherme",
   "IsCtaWhatsApp": false,
   "AnswerQuickly": false,
   "Localization": [
@@ -112,38 +99,30 @@
     "State": "São Paulo (SP)",
     "City": "São Paulo",
     "Country": "Brasil",
-    "Neighborhood": "Vila Guilherme",
-    "ZipCode": "02052045",
-    "AbbrState": "Rua Nelson de Moraes Lopes, 207"
+    "ZipCode": "02416060",
+    "AbbrState": "SP"
    }
   ]
  },
  "Prices": {
-  "Price": 90990.0,
-  "SearchPrice": 90990.0,
-  "FinancingStartValue": 1788.22,
+  "Price": 89900.0,
+  "SearchPrice": 89900.0,
+  "FinancingStartValue": 1766.8,
   "FinancingTotalInstallments": 60,
   "FinancingInterestRate": 0.019
  },
- "HotDeal": [
-  {
-   "Id": "3859",
-   "Value": "Loja Oficial Grupo Automob"
-  }
- ],
  "ListingType": "U",
- "ProductCode": "38489",
+ "ProductCode": "674",
  "Channels": [
   {
    "id": 0,
    "Value": "Webmotors"
   }
  ],
- "LongComment": "Escolher a marca Renault é optar por qualidade, inovação e confiabilidade. Com design arrojado e tecnologia de ponta, os veículos Renault destacam-se no mercado automotivo. O Renault Duster Plus Intense 1.6 (Aut.) é o SUV ideal para quem busca conforto, segurança e economia de combustível. Com apenas 21987 km rodados, este veículo combina um design moderno com um desempenho excepcional. Seja para o dia a dia na cidade ou para aventuras off-road, o Duster Plus Intense 1.6 oferece a versatilidade ",
- "FipePercent": 89,
+ "FipePercent": 99,
  "GoodDeal": true,
  "IsElegibleVehicleInspection": false,
- "IsElegible360View": true,
+ "IsElegible360View": false,
  "IsElegibleManufacturerStamp": false,
  "MediaZeroKm": false
 }
