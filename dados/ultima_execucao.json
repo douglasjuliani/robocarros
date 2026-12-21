@@ -1,14 +1,14 @@
 {
- "data": "2026-12-21T05:54:10+00:00",
+ "data": "2026-12-21T15:45:07+00:00",
  "ativos": 384,
- "novos": 384,
+ "novos": 301,
  "email_enviado": false,
  "fontes": [
   {
    "busca": "Duster",
    "fonte": "olx",
-   "anuncios": 750,
-   "aprovados": 83
+   "erro": "HTTPError: HTTP Error 403: ",
+   "usando_cache": true
   },
   {
    "busca": "Duster",
