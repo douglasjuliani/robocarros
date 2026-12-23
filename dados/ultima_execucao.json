@@ -1,7 +1,7 @@
 {
- "data": "2026-12-23T00:33:48+00:00",
- "ativos": 382,
- "novos": 291,
+ "data": "2026-12-23T07:22:12+00:00",
+ "ativos": 388,
+ "novos": 297,
  "email_enviado": false,
  "fontes": [
   {
@@ -14,13 +14,13 @@
    "busca": "Duster",
    "fonte": "webmotors",
    "anuncios": 360,
-   "aprovados": 291
+   "aprovados": 293
   },
   {
    "busca": "Duster",
    "fonte": "mercadolivre",
-   "erro": "ValueError: Mercado Livre: nenhum anúncio na página (layout mudou ou acesso bloqueado)",
-   "usando_cache": false
+   "anuncios": 96,
+   "aprovados": 8
   },
   {
    "busca": "Duster",
