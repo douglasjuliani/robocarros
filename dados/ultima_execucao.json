@@ -1,26 +1,26 @@
 {
- "data": "2026-12-24T02:45:21+00:00",
- "ativos": 369,
- "novos": 365,
+ "data": "2026-12-24T10:39:55+00:00",
+ "ativos": 367,
+ "novos": 294,
  "email_enviado": false,
  "fontes": [
   {
    "busca": "Duster",
    "fonte": "olx",
-   "anuncios": 750,
-   "aprovados": 73
+   "erro": "HTTPError: HTTP Error 403: ",
+   "usando_cache": true
   },
   {
    "busca": "Duster",
    "fonte": "webmotors",
    "anuncios": 360,
-   "aprovados": 292
+   "aprovados": 294
   },
   {
    "busca": "Duster",
    "fonte": "mercadolivre",
    "erro": "ValueError: Mercado Livre: nenhum anúncio na página (layout mudou ou acesso bloqueado)",
-   "usando_cache": true
+   "usando_cache": false
   },
   {
    "busca": "Duster",
