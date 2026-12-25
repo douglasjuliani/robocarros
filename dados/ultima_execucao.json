@@ -1,6 +1,6 @@
 {
- "data": "2026-12-24T23:04:50+00:00",
- "ativos": 368,
+ "data": "2026-12-25T03:13:21+00:00",
+ "ativos": 295,
  "novos": 295,
  "email_enviado": false,
  "fontes": [
@@ -8,7 +8,7 @@
    "busca": "Duster",
    "fonte": "olx",
    "erro": "HTTPError: HTTP Error 403: ",
-   "usando_cache": true
+   "usando_cache": false
   },
   {
    "busca": "Duster",
