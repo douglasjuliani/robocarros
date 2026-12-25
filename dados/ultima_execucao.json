@@ -1,20 +1,20 @@
 {
- "data": "2026-12-25T10:48:48+00:00",
- "ativos": 398,
- "novos": 398,
+ "data": "2026-12-25T17:50:41+00:00",
+ "ativos": 395,
+ "novos": 293,
  "email_enviado": false,
  "fontes": [
   {
    "busca": "Duster",
    "fonte": "olx",
-   "anuncios": 750,
-   "aprovados": 102
+   "erro": "HTTPError: HTTP Error 403: ",
+   "usando_cache": true
   },
   {
    "busca": "Duster",
    "fonte": "webmotors",
    "anuncios": 360,
-   "aprovados": 296
+   "aprovados": 293
   },
   {
    "busca": "Duster",
