@@ -1,20 +1,20 @@
 {
- "data": "2026-12-25T03:13:21+00:00",
- "ativos": 295,
- "novos": 295,
+ "data": "2026-12-25T10:48:48+00:00",
+ "ativos": 398,
+ "novos": 398,
  "email_enviado": false,
  "fontes": [
   {
    "busca": "Duster",
    "fonte": "olx",
-   "erro": "HTTPError: HTTP Error 403: ",
-   "usando_cache": false
+   "anuncios": 750,
+   "aprovados": 102
   },
   {
    "busca": "Duster",
    "fonte": "webmotors",
    "anuncios": 360,
-   "aprovados": 295
+   "aprovados": 296
   },
   {
    "busca": "Duster",
@@ -25,8 +25,8 @@
   {
    "busca": "Duster",
    "fonte": "icarros",
-   "anuncios": 0,
-   "aprovados": 0
+   "erro": "HTTPError: HTTP Error 403: ",
+   "usando_cache": true
   }
  ]
 }
