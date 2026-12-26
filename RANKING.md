@@ -1,6 +1,6 @@
 # 🚗 Lista de prioridade
 
-Atualizada em 25/12/2026 23:03 (UTC). Ordenada do anúncio **mais abaixo da média** para o mais caro.
+Atualizada em 26/12/2026 03:08 (UTC). Ordenada do anúncio **mais abaixo da média** para o mais caro.
 A média compara com anúncios do mesmo ano e motor (ex.: 2024 1.6) quando há 3 ou mais; senão, do mesmo ano; senão, a média geral.
 
 | # | Anúncio | Preço | Média (grupo) | Diferença | Ano modelo | Km | Local | Site |
