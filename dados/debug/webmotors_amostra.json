@@ -1,42 +1,90 @@
 {
- "UniqueId": 83268224,
+ "UniqueId": 81372003,
  "Media": {
   "Photos": [
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473018985.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16143784298.jpg",
     "Order": 1
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473399269.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem1614392194.jpg",
     "Order": 2
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473068284.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16144063097.jpg",
     "Order": 3
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473071539.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16144186731.jpg",
     "Order": 4
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17472968477.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16144339766.jpg",
     "Order": 5
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473384756.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16144469697.jpg",
     "Order": 6
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473379564.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem1614463312.jpg",
     "Order": 7
    },
    {
-    "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17472997192.jpg",
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16144762939.jpg",
     "Order": 8
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16144909717.jpg",
+    "Order": 9
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145035411.jpg",
+    "Order": 10
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145179815.jpg",
+    "Order": 11
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145314965.jpg",
+    "Order": 12
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145462216.jpg",
+    "Order": 13
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145597048.jpg",
+    "Order": 14
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145734254.jpg",
+    "Order": 15
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16145859283.jpg",
+    "Order": 16
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16150002244.jpg",
+    "Order": 17
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16150145953.jpg",
+    "Order": 18
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16150323993.jpg",
+    "Order": 19
+   },
+   {
+    "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16150453984.jpg",
+    "Order": 20
    }
   ]
  },
- "PhotoPath": "2026\\202612\\20261219\\renaultduster13tceflexiconicplusxtronic-WMIMAGEM17473018985.jpg",
+ "PhotoPath": "2026\\202610\\20261020\\renault-duster-1.3-tce-flex-iconic-plus-xtronic-wmimagem16143784298.jpg",
  "Specification": {
   "Title": "RENAULT DUSTER 1.3 TCE FLEX ICONIC PLUS X-TRONIC",
   "Make": {
@@ -51,28 +99,22 @@
    "id": 379585,
    "Value": "1.3 TCE FLEX ICONIC PLUS X-TRONIC"
   },
-  "YearFabrication": "2024",
-  "YearModel": 2025.0,
-  "Odometer": 29758.0,
-  "Transmission": "CVT",
+  "YearFabrication": "2026",
+  "YearModel": 2027.0,
+  "Odometer": 7466.0,
+  "Transmission": "Automática",
   "NumberPorts": "4",
   "BodyType": "Utilitário esportivo",
   "Auction": false,
   "VehicleAttributes": [
    {
-    "Name": "Único dono"
-   },
-   {
-    "Name": "Licenciado"
-   },
-   {
-    "Name": "Garantia de fábrica"
+    "Name": "Aceita troca"
    }
   ],
   "Armored": "N",
   "Color": {
-   "IdPrimary": "30405",
-   "Primary": "Cinza"
+   "IdPrimary": "30404",
+   "Primary": "Branco"
   },
   "EngineSize": "1.3",
   "HorsePower": "170 cv",
@@ -82,48 +124,60 @@
   "WheelSize": "17"
  },
  "Seller": {
-  "Id": 12387151,
-  "SellerType": "PF",
-  "City": "São Paulo",
-  "State": "São Paulo (SP)",
+  "Id": 3830888,
+  "SellerType": "PJ",
+  "City": "Pomerode",
+  "State": "Santa Catarina (SC)",
   "AdType": {
-   "id": 4,
-   "Value": "Pessoa Física"
+   "id": 1,
+   "Value": "Loja"
   },
   "BudgetInvestimento": 0,
   "DealerScore": 0,
   "CarDelivery": false,
   "TrocaComTroco": false,
   "ExceededPlan": false,
-  "IsCtaWhatsApp": false,
+  "FantasyName": "BRYCH MOTOS & VEÍCULOS",
+  "IsCtaWhatsApp": true,
   "AnswerQuickly": false,
   "Localization": [
    {
-    "State": "São Paulo (SP)",
-    "City": "São Paulo",
+    "State": "Santa Catarina (SC)",
+    "City": "Pomerode",
     "Country": "Brasil",
-    "ZipCode": "03104010",
-    "AbbrState": "SP"
+    "Neighborhood": "testo rega",
+    "ZipCode": "89107000",
+    "AbbrState": "Rua Pres Costa e Silva 2493"
    }
   ]
  },
  "Prices": {
-  "Price": 105000.0,
-  "SearchPrice": 105000.0,
-  "FinancingStartValue": 2063.56,
+  "Price": 133900.0,
+  "SearchPrice": 133900.0,
+  "FinancingStartValue": 2631.53,
   "FinancingTotalInstallments": 60,
   "FinancingInterestRate": 0.019
  },
+ "HotDeal": [
+  {
+   "Id": "4020",
+   "Value": "Pós Black Santander"
+  }
+ ],
  "ListingType": "U",
- "ProductCode": "674",
+ "ProductCode": "38488",
  "Channels": [
+  {
+   "id": 0,
+   "Value": "BuscaCarros"
+  },
   {
    "id": 0,
    "Value": "Webmotors"
   }
  ],
- "LongComment": "Renault Duster Iconic Plus 1.  3 TCe Flex X-Tronic 2025 - topo de linha com motor turbo 170 cv, câmbio CVT automático e dirigibilidade impecável.  Porta-malas 475L, altura de solo 23,7 cm, câmeras 360°, multimídia 8\" com espelhamento, ar digital, faróis LED e rodas aro 17\".  Único dono, garantia de fábrica, revisões em concessionária, pintura original e sem sinistros.  Pronto para transferir! ",
- "FipePercent": 100,
+ "LongComment": "RENAULT DUSTER ICONIC PLUS 1.3 TURBO FLEX AUTOMÁTICO 2027 R$133.800,00.Em excelente estado de conservação, com apenas 7.466Km, possui manual do proprietário e chave reserva, câmbio automático CVT, ar condicionado, direção elétrica, freios abs, airbag, kit multimídia original com câmera de ré, vidros, travas e retrovisores elétricos, sensor de estacionamento, alerta de mudança de faixa, realmente sem detalhes. Vale a pena conferir, p... Publicado pelo Autos 360, o integrador oficial do Grupo OLX.",
+ "FipePercent": 101,
  "IsElegibleVehicleInspection": false,
  "IsElegible360View": false,
  "IsElegibleManufacturerStamp": false,
