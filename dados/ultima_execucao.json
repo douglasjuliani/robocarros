@@ -1,7 +1,7 @@
 {
- "data": "2026-12-31T06:47:15+00:00",
- "ativos": 411,
- "novos": 298,
+ "data": "2026-12-31T15:27:02+00:00",
+ "ativos": 415,
+ "novos": 302,
  "email_enviado": false,
  "fontes": [
   {
@@ -14,7 +14,7 @@
    "busca": "Duster",
    "fonte": "webmotors",
    "anuncios": 360,
-   "aprovados": 298
+   "aprovados": 302
   },
   {
    "busca": "Duster",
