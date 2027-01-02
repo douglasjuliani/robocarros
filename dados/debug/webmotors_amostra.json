@@ -1,16 +1,76 @@
 {
- "UniqueId": 83312400,
+ "UniqueId": 83403015,
  "Media": {
   "Photos": [
    {
-    "PhotoPath": "2026\\202612\\20261223\\renault-duster-1.6-16v-sce-flex-iconic-plus-xtronic-wmimagem01162290746.jpg",
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem1335296317.jpg",
     "Order": 1
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353114843.jpg",
+    "Order": 2
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353268135.jpg",
+    "Order": 3
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353410654.jpg",
+    "Order": 4
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353558147.jpg",
+    "Order": 5
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353679067.jpg",
+    "Order": 6
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353819337.jpg",
+    "Order": 7
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13353940756.jpg",
+    "Order": 8
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13354118066.jpg",
+    "Order": 9
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13354259750.jpg",
+    "Order": 10
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13354439834.jpg",
+    "Order": 11
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13354576273.jpg",
+    "Order": 12
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13354715032.jpg",
+    "Order": 13
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem1335486345.jpg",
+    "Order": 14
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13354997979.jpg",
+    "Order": 15
+   },
+   {
+    "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem13355149333.jpg",
+    "Order": 16
    }
   ]
  },
- "PhotoPath": "2026\\202612\\20261223\\renault-duster-1.6-16v-sce-flex-iconic-plus-xtronic-wmimagem01162290746.jpg",
+ "PhotoPath": "2026\\202612\\20261228\\renault-duster-1.6-16v-sce-flex-intense-plus-xtronic-wmimagem1335296317.jpg",
  "Specification": {
-  "Title": "RENAULT DUSTER 1.6 16V SCE FLEX ICONIC PLUS X-TRONIC",
+  "Title": "RENAULT DUSTER 1.6 16V SCE FLEX INTENSE PLUS X-TRONIC",
   "Make": {
    "id": 30,
    "Value": "RENAULT"
@@ -20,52 +80,37 @@
    "Value": "DUSTER"
   },
   "Version": {
-   "id": 379583,
-   "Value": "1.6 16V SCE FLEX ICONIC PLUS X-TRONIC"
+   "id": 379584,
+   "Value": "1.6 16V SCE FLEX INTENSE PLUS X-TRONIC"
   },
   "YearFabrication": "2025",
   "YearModel": 2026.0,
-  "Odometer": 4000.0,
+  "Odometer": 26017.0,
   "Transmission": "Automática",
   "NumberPorts": "4",
   "BodyType": "Utilitário esportivo",
   "Auction": false,
   "VehicleAttributes": [
    {
-    "Name": "Aceita troca"
-   },
-   {
-    "Name": "Único dono"
-   },
-   {
-    "Name": "Todas as revisões feitas pela concessionária"
-   },
-   {
     "Name": "IPVA pago"
-   },
-   {
-    "Name": "Licenciado"
-   },
-   {
-    "Name": "Garantia de fábrica"
    }
   ],
   "Armored": "N",
   "Color": {
-   "IdPrimary": "30410",
-   "Primary": "Preto"
+   "IdPrimary": "30409",
+   "Primary": "Prata"
   },
   "EngineSize": "1.6",
   "HorsePower": "120 cv",
   "Traction": "Dianteira",
   "TrunkCapacity": "475 l",
   "FuelTankCapacity": "50 l",
-  "WheelSize": "17"
+  "WheelSize": "16"
  },
  "Seller": {
-  "Id": 3967611,
+  "Id": 3957615,
   "SellerType": "PJ",
-  "City": "São José dos Campos",
+  "City": "São Paulo",
   "State": "São Paulo (SP)",
   "AdType": {
    "id": 2,
@@ -76,40 +121,40 @@
   "CarDelivery": false,
   "TrocaComTroco": false,
   "ExceededPlan": false,
-  "FantasyName": "Itavema Seminovos",
+  "FantasyName": "Quality Toyota São Miguel",
   "IsCtaWhatsApp": false,
   "AnswerQuickly": false,
   "Localization": [
    {
     "State": "São Paulo (SP)",
-    "City": "São José dos Campos",
+    "City": "São Paulo",
     "Country": "Brasil",
-    "Neighborhood": "Mte Castelo",
-    "ZipCode": "12215380",
-    "AbbrState": "Av. Juscelino Kubitschek, 5595"
+    "Neighborhood": "Vl Norma",
+    "ZipCode": "08070000",
+    "AbbrState": "Av. São Miguel, 8704"
    }
   ]
  },
  "Prices": {
-  "Price": 114890.0,
-  "SearchPrice": 114890.0,
-  "FinancingStartValue": 2257.93,
+  "Price": 92890.0,
+  "SearchPrice": 92890.0,
+  "FinancingStartValue": 1825.57,
   "FinancingTotalInstallments": 60,
   "FinancingInterestRate": 0.019
  },
  "ListingType": "U",
- "ProductCode": "1614",
+ "ProductCode": "2611",
  "Channels": [
   {
    "id": 0,
    "Value": "Webmotors"
   }
  ],
- "LongComment": "Baixa km, Garantia da Loja, Nenhuma Batida, Pneus Novos, Feito Vistoria Cautelar\n\n",
- "FipePercent": 98,
+ "LongComment": "Aproveite também as outras vantagens que oferecemos – Preços imbatíveis, as melhores condições de financiamento, carros revisados e com garantia, veículos com laudo cautelar  aprovados. Fazemos a melhor avaliação de mercado em seu veículo da troca. Agende já seu test-drive! Consulte nossos consultores. Nos reservamos no direito de possíveis erros de digitação e de possíveis alterações de preço sem prévia comunicação",
+ "FipePercent": 91,
  "GoodDeal": true,
- "IsElegibleVehicleInspection": false,
- "IsElegible360View": false,
+ "IsElegibleVehicleInspection": true,
+ "IsElegible360View": true,
  "IsElegibleManufacturerStamp": false,
  "MediaZeroKm": false
 }
